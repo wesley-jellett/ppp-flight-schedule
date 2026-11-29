@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:30:48.426160+10:00",
+  "generated_at": "2026-11-30T07:45:37.268175+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -63,7 +63,7 @@
         "flight": "JQ841",
         "carrier": "JQ",
         "number": 841,
-        "destination": "Sydney",
+        "destination": "Sydney  Check in open at 11:55 close at 13:15",
         "std": "13:55",
         "etd": "13:55",
         "status": null,
@@ -86,7 +86,7 @@
         "flight": "QN82",
         "carrier": "QN",
         "number": 82,
-        "destination": "Cairns",
+        "destination": "Cairns  Check in open at 12:50 close at 13:50",
         "std": "14:20",
         "etd": "14:20",
         "status": null,
