@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:15:39.836725+10:00",
+  "generated_at": "2026-11-30T14:30:52.616661+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Cairns  Check in open at 12:50 close at 13:50",
         "std": "14:20",
         "etd": "14:20",
-        "status": "Check-in Closed",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -43,8 +43,8 @@
         "destination": "Sydney  Check in open at 11:55 close at 14:00",
         "std": "13:55",
         "etd": "14:50",
-        "status": "Delayed",
-        "delayed": true
+        "status": "Boarding",
+        "delayed": false
       },
       "at_risk": false
     },
@@ -55,7 +55,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:57",
+        "eta": "15:00",
         "status": "On The Way",
         "delayed": false
       },
@@ -65,7 +65,7 @@
         "number": 1118,
         "destination": "Brisbane",
         "std": "15:35",
-        "etd": "15:35",
+        "etd": "15:41",
         "status": "Check-in Open",
         "delayed": false
       },
