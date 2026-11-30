@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-11-30T14:30:52.616661+10:00",
+  "generated_at": "2026-11-30T14:45:44.013557+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "QN81",
-        "carrier": "QN",
-        "number": 81,
-        "origin": "Cairns",
-        "sta": "13:50",
-        "eta": "13:49",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Check in open at 12:50 close at 13:50",
-        "std": "14:20",
-        "etd": "14:20",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ840",
@@ -44,6 +21,29 @@
         "std": "13:55",
         "etd": "14:50",
         "status": "Boarding",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "QN81",
+        "carrier": "QN",
+        "number": 81,
+        "origin": "Cairns",
+        "sta": "13:50",
+        "eta": "13:49",
+        "status": "Landed",
+        "delayed": false
+      },
+      "departure": {
+        "flight": "QN82",
+        "carrier": "QN",
+        "number": 82,
+        "destination": "Cairns  Check in open at 12:50 close at 13:50",
+        "std": "14:20",
+        "etd": "14:20",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
