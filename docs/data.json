@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:15:42.079226+10:00",
+  "generated_at": "2026-11-30T11:30:47.378512+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,8 +9,8 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:25",
-        "status": null,
+        "eta": "12:30",
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
@@ -20,29 +20,6 @@
         "destination": "Brisbane  Check in open at 11:05 clise at 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": "Relax",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:15",
-        "status": null,
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ841",
-        "carrier": "JQ",
-        "number": 841,
-        "destination": "Sydney  Check in open at 11:55 close at 13:15",
-        "std": "13:55",
-        "etd": "13:55",
         "status": "Relax",
         "delayed": false
       },
@@ -66,7 +43,38 @@
         "destination": "Cairns  Check in open at 12:50 close at 13:50",
         "std": "14:20",
         "etd": "14:20",
-        "status": null,
+        "status": "Relax",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ840",
+        "carrier": "JQ",
+        "number": 840,
+        "origin": "Sydney",
+        "sta": "13:15",
+        "eta": "14:00",
+        "status": "Delayed 45min",
+        "eta_slipped": {
+          "prev_eta": "13:15",
+          "slip_min": 45
+        },
+        "delayed": true
+      },
+      "departure": {
+        "flight": "JQ841",
+        "carrier": "JQ",
+        "number": 841,
+        "destination": "Sydney  Check in open at 11:55 close at 13:15",
+        "std": "13:55",
+        "etd": "14:40",
+        "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "13:55",
+          "slip_min": 45
+        },
         "delayed": false
       },
       "at_risk": false
