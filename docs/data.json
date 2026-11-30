@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:30:48.388383+10:00",
+  "generated_at": "2026-12-01T08:45:39.689513+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Melbourne  Check in open at 7:10 close at 8:30",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Relax",
+        "status": "Final Call",
         "delayed": false
       },
       "at_risk": false
