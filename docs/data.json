@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:45:38.950072+10:00",
+  "generated_at": "2026-12-01T12:00:52.735163+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -19,7 +19,7 @@
         "number": 835,
         "destination": "Brisbane  Check in open at 11:05 close at 12:25",
         "std": "13:05",
-        "etd": "13:05",
+        "etd": "13:10",
         "status": "Check-in Open",
         "delayed": false
       },
@@ -32,7 +32,7 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:15",
+        "eta": "13:10",
         "status": "On The Way",
         "delayed": false
       },
@@ -78,9 +78,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:55",
-        "status": null,
-        "delayed": false
+        "eta": "14:57",
+        "status": "Delayed 2min",
+        "delayed": true
       },
       "departure": {
         "flight": "VA1118",
