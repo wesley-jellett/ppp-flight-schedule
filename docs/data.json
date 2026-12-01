@@ -1,34 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:15:38.726635+10:00",
+  "generated_at": "2026-12-01T14:30:58.001409+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "QN81",
-        "carrier": "QN",
-        "number": 81,
-        "origin": "Cairns",
-        "sta": "13:50",
-        "eta": "13:50",
-        "status": null,
-        "eta_slipped": {
-          "prev_eta": "14:35",
-          "slip_min": -45
-        },
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Check in open at 13:35 close at 14:35",
-        "std": "14:20",
-        "etd": "15:05",
-        "status": "Delayed",
-        "delayed": true
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ840",
@@ -59,7 +32,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:49",
+        "eta": "14:51",
         "status": "On The Way",
         "delayed": false
       },
@@ -72,6 +45,33 @@
         "etd": "15:35",
         "status": "Relax",
         "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "QN81",
+        "carrier": "QN",
+        "number": 81,
+        "origin": "Cairns",
+        "sta": "13:50",
+        "eta": "15:27",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "13:50",
+          "slip_min": 97
+        },
+        "delayed": false
+      },
+      "departure": {
+        "flight": "QN82",
+        "carrier": "QN",
+        "number": 82,
+        "destination": "Cairns  Check in open at 13:35 close at 14:35",
+        "std": "14:20",
+        "etd": "15:05",
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": false
     }
