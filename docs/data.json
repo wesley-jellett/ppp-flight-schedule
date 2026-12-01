@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-01T15:30:48.878679+10:00",
+  "generated_at": "2026-12-01T15:45:40.254905+10:00",
   "airport": "PPP",
   "pairs": [
+    {
+      "arrival": {
+        "flight": "QN81",
+        "carrier": "QN",
+        "number": 81,
+        "origin": "Cairns",
+        "sta": "13:50",
+        "eta": "15:30",
+        "status": "Landed",
+        "delayed": false
+      },
+      "departure": {
+        "flight": "QN82",
+        "carrier": "QN",
+        "number": 82,
+        "destination": "Cairns  Check in open at 13:35 close at 14:35",
+        "std": "14:20",
+        "etd": "15:05",
+        "status": "Departed",
+        "delayed": false
+      },
+      "at_risk": false
+    },
     {
       "arrival": {
         "flight": "VA1117",
@@ -20,30 +43,7 @@
         "destination": "Brisbane  Check in open at 13:40 close at 15:05",
         "std": "15:35",
         "etd": "15:35",
-        "status": "Boarding Closed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "QN81",
-        "carrier": "QN",
-        "number": 81,
-        "origin": "Cairns",
-        "sta": "13:50",
-        "eta": "15:30",
-        "status": "Delayed 1h 40min",
-        "delayed": true
-      },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Check in open at 13:35 close at 14:35",
-        "std": "14:20",
-        "etd": "15:05",
-        "status": "Boarding Soon",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
