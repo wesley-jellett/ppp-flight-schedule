@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:45:40.254905+10:00",
+  "generated_at": "2026-12-01T16:00:55.162592+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -13,16 +13,7 @@
         "status": "Landed",
         "delayed": false
       },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Check in open at 13:35 close at 14:35",
-        "std": "14:20",
-        "etd": "15:05",
-        "status": "Departed",
-        "delayed": false
-      },
+      "departure": null,
       "at_risk": false
     },
     {
