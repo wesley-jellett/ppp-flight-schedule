@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:45:40.768186+10:00",
+  "generated_at": "2026-12-01T14:00:51.536026+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,29 +20,6 @@
         "destination": "Sydney  Check in open at 11:55 close at 13:15",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Boarding",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:30",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in open at 11:05 close at 12:25",
-        "std": "13:05",
-        "etd": "13:10",
         "status": "Departed",
         "delayed": false
       },
@@ -66,8 +43,8 @@
         "destination": "Cairns  Check in open at 13:35 close at 14:35",
         "std": "14:20",
         "etd": "15:05",
-        "status": "Relax",
-        "delayed": false
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": false
     },
