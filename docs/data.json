@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:30:58.001409+10:00",
+  "generated_at": "2026-12-01T14:45:41.757252+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:51",
+        "eta": "14:53",
         "status": "On The Way",
         "delayed": false
       },
@@ -57,10 +57,6 @@
         "sta": "13:50",
         "eta": "15:27",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "13:50",
-          "slip_min": 97
-        },
         "delayed": false
       },
       "departure": {
