@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:45:41.757252+10:00",
+  "generated_at": "2026-12-01T15:00:57.166200+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,8 +32,8 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:53",
-        "status": "On The Way",
+        "eta": "14:51",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -55,8 +55,12 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "15:27",
+        "eta": "15:42",
         "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "15:27",
+          "slip_min": 15
+        },
         "delayed": false
       },
       "departure": {
