@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:00:50.319103+10:00",
+  "generated_at": "2026-12-02T14:15:42.536957+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:40",
+        "eta": "14:41",
         "status": "On The Way",
         "delayed": false
       },
