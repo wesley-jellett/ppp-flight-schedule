@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:45:37.983450+10:00",
+  "generated_at": "2026-12-02T14:00:50.319103+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,29 +20,6 @@
         "destination": "Sydney",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Boarding",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:18",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane",
-        "std": "13:05",
-        "etd": "13:10",
         "status": "Departed",
         "delayed": false
       },
@@ -55,7 +32,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:38",
+        "eta": "14:40",
         "status": "On The Way",
         "delayed": false
       },
