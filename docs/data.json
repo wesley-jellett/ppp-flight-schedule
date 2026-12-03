@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:30:50.272091+10:00",
+  "generated_at": "2026-12-03T13:45:43.967397+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,8 +20,8 @@
         "destination": "Brisbane  Check in close 13:15",
         "std": "13:05",
         "etd": "13:55",
-        "status": "Delayed",
-        "delayed": true
+        "status": "Final Call",
+        "delayed": false
       },
       "at_risk": false
     },
