@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:45:37.677759+10:00",
+  "generated_at": "2026-12-04T12:00:56.229973+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -42,35 +42,12 @@
         "number": 835,
         "destination": "Brisbane  Check in open 11:05 until 12:25",
         "std": "13:05",
-        "etd": "13:05",
+        "etd": "13:25",
         "status": "Check-in Open",
         "etd_slipped": {
-          "prev_etd": "13:25",
-          "slip_min": -20
+          "prev_etd": "13:05",
+          "slip_min": 20
         },
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "14:00",
-        "status": "Delayed 45min",
-        "delayed": true
-      },
-      "departure": {
-        "flight": "JQ841",
-        "carrier": "JQ",
-        "number": 841,
-        "destination": "Sydney  Check in open 11:05 until 13:15",
-        "std": "13:55",
-        "etd": "14:15",
-        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -94,6 +71,37 @@
         "std": "14:45",
         "etd": "14:45",
         "status": "Relax",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ840",
+        "carrier": "JQ",
+        "number": 840,
+        "origin": "Sydney",
+        "sta": "13:15",
+        "eta": "14:17",
+        "status": "Delayed 1h 2min",
+        "eta_slipped": {
+          "prev_eta": "14:00",
+          "slip_min": 17
+        },
+        "delayed": true
+      },
+      "departure": {
+        "flight": "JQ841",
+        "carrier": "JQ",
+        "number": 841,
+        "destination": "Sydney  Check in open 11:05 until 13:20",
+        "std": "13:55",
+        "etd": "14:40",
+        "status": "Check-in Open",
+        "etd_slipped": {
+          "prev_etd": "14:15",
+          "slip_min": 25
+        },
         "delayed": false
       },
       "at_risk": false
