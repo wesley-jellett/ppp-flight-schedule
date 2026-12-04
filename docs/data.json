@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-04T12:30:50.991304+10:00",
+  "generated_at": "2026-12-04T12:45:44.384745+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "QN85",
-        "carrier": "QN",
-        "number": 85,
-        "origin": "Cairns",
-        "sta": "11:20",
-        "eta": "11:21",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN86",
-        "carrier": "QN",
-        "number": 86,
-        "destination": "Cairns  Check in open 10:20 until 11:20",
-        "std": "11:50",
-        "etd": "11:50",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ834",
@@ -32,8 +9,8 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:35",
-        "status": "On The Way",
+        "eta": "12:39",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -43,7 +20,38 @@
         "destination": "Brisbane  Check in open 11:05 until 12:25",
         "std": "13:05",
         "etd": "13:30",
+        "status": "Boarding Soon",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ840",
+        "carrier": "JQ",
+        "number": 840,
+        "origin": "Sydney",
+        "sta": "13:15",
+        "eta": "13:15",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "14:17",
+          "slip_min": -62
+        },
+        "delayed": false
+      },
+      "departure": {
+        "flight": "JQ841",
+        "carrier": "JQ",
+        "number": 841,
+        "destination": "Sydney  Check in open 11:05 until 14:00",
+        "std": "13:55",
+        "etd": "13:55",
         "status": "Check-in Open",
+        "etd_slipped": {
+          "prev_etd": "14:40",
+          "slip_min": -45
+        },
         "delayed": false
       },
       "at_risk": false
@@ -73,29 +81,6 @@
     },
     {
       "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "14:17",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ841",
-        "carrier": "JQ",
-        "number": 841,
-        "destination": "Sydney  Check in open 11:05 until 14:00",
-        "std": "13:55",
-        "etd": "14:40",
-        "status": "Check-in Open",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
         "flight": "VA1117",
         "carrier": "VA",
         "number": 1117,
@@ -112,7 +97,7 @@
         "destination": "Brisbane  Check in open 13:40 until 15:05",
         "std": "15:35",
         "etd": "15:35",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
