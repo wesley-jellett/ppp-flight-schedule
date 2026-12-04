@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:15:49.825359+10:00",
+  "generated_at": "2026-12-04T12:30:50.991304+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:39",
+        "eta": "12:35",
         "status": "On The Way",
         "delayed": false
       },
@@ -42,7 +42,7 @@
         "number": 835,
         "destination": "Brisbane  Check in open 11:05 until 12:25",
         "std": "13:05",
-        "etd": "13:25",
+        "etd": "13:30",
         "status": "Check-in Open",
         "delayed": false
       },
@@ -79,14 +79,14 @@
         "origin": "Sydney",
         "sta": "13:15",
         "eta": "14:17",
-        "status": "Delayed 1h 2min",
-        "delayed": true
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "JQ841",
         "carrier": "JQ",
         "number": 841,
-        "destination": "Sydney  Check in open 11:05 until 13:20",
+        "destination": "Sydney  Check in open 11:05 until 14:00",
         "std": "13:55",
         "etd": "14:40",
         "status": "Check-in Open",
