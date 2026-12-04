@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-04T14:15:40.162270+10:00",
+  "generated_at": "2026-12-04T14:30:47.496048+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:39",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in open 11:05 until 12:25",
-        "std": "13:05",
-        "etd": "13:30",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ840",
@@ -43,7 +20,7 @@
         "destination": "Sydney  Check in open 11:05 until 14:10",
         "std": "13:55",
         "etd": "14:50",
-        "status": "Boarding Soon",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -55,7 +32,7 @@
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:26",
+        "eta": "14:28",
         "status": "On The Way",
         "delayed": false
       },
@@ -66,7 +43,7 @@
         "destination": "Brisbane  Check in open 12:45 until 14:05",
         "std": "14:45",
         "etd": "15:00",
-        "status": "Check-in Open",
+        "status": "Check-in Closed",
         "delayed": false
       },
       "at_risk": false
@@ -78,7 +55,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:11",
+        "eta": "15:13",
         "status": "On The Way",
         "delayed": false
       },
@@ -88,15 +65,15 @@
         "number": 1118,
         "destination": "Brisbane  Check in open 13:40 until 15:05",
         "std": "15:35",
-        "etd": "15:35",
+        "etd": "15:56",
         "status": "Relax",
         "etd_slipped": {
-          "prev_etd": "15:56",
-          "slip_min": -21
+          "prev_etd": "15:35",
+          "slip_min": 21
         },
         "delayed": false
       },
-      "at_risk": true
+      "at_risk": false
     }
   ]
 }
