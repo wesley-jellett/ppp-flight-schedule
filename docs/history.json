@@ -176460,5 +176460,75 @@
         "flights": []
       }
     ]
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "snapshots": [
+      {
+        "at": "12:45",
+        "flights": [
+          {
+            "flight": "JQ834",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "12:25",
+            "estimated": "12:15",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ835",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 11:05 - 12:25",
+            "scheduled": "13:05",
+            "estimated": "13:05",
+            "status": "Final Call",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ840",
+            "kind": "arr",
+            "route": "Sydney",
+            "scheduled": "13:15",
+            "estimated": "14:30",
+            "status": "Delayed 1h 15min",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ841",
+            "kind": "dep",
+            "route": "Sydney  Check in open 11:05 - 14:10",
+            "scheduled": "13:55",
+            "estimated": "14:50",
+            "status": "Relax",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "15:45",
+            "status": "Delayed 50min",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 14:10 - 15:05",
+            "scheduled": "15:35",
+            "estimated": "16:20",
+            "status": "Delayed 45min",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
+      }
+    ]
   }
 }
