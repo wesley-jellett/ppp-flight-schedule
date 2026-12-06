@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-06T02:11:46.945288+10:00",
+  "generated_at": "2026-12-06T12:01:14.411673+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ842",
-        "carrier": "JQ",
-        "number": 842,
-        "origin": "Melbourne",
-        "sta": "08:30",
-        "eta": "08:30",
-        "status": null,
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ843",
-        "carrier": "JQ",
-        "number": 843,
-        "destination": "Melbourne",
-        "std": "09:10",
-        "etd": "09:10",
-        "status": null,
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "QN85",
@@ -32,8 +9,12 @@
         "number": 85,
         "origin": "Cairns",
         "sta": "11:20",
-        "eta": "11:20",
-        "status": null,
+        "eta": "11:36",
+        "status": "Landed",
+        "eta_slipped": {
+          "prev_eta": "11:20",
+          "slip_min": 16
+        },
         "delayed": false
       },
       "departure": {
@@ -43,10 +24,10 @@
         "destination": "Cairns",
         "std": "11:50",
         "etd": "11:50",
-        "status": null,
+        "status": "Boarding Closed",
         "delayed": false
       },
-      "at_risk": false
+      "at_risk": true
     },
     {
       "arrival": {
@@ -55,18 +36,18 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:25",
-        "status": null,
+        "eta": "12:19",
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
         "flight": "JQ835",
         "carrier": "JQ",
         "number": 835,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check in open 11:05 to 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": null,
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -78,8 +59,8 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:15",
-        "status": null,
+        "eta": "13:07",
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
@@ -88,8 +69,8 @@
         "number": 841,
         "destination": "Sydney",
         "std": "13:55",
-        "etd": "13:55",
-        "status": null,
+        "etd": "14:00",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -112,7 +93,7 @@
         "destination": "Brisbane",
         "std": "14:45",
         "etd": "14:45",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
