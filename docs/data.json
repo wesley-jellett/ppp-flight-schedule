@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:30:53.620161+10:00",
+  "generated_at": "2026-12-07T11:45:40.384914+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -48,10 +48,6 @@
         "sta": "13:15",
         "eta": "13:33",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "13:15",
-          "slip_min": 18
-        },
         "delayed": false
       },
       "departure": {
