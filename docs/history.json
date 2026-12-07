@@ -179097,6 +179097,21 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "16:30",
+        "flights": [
+          {
+            "flight": "JQ842",
+            "kind": "arr",
+            "route": "Melbourne",
+            "scheduled": "08:30",
+            "estimated": "08:24",
+            "status": "Early 6min",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
