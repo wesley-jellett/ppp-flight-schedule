@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:45:42.650477+10:00",
+  "generated_at": "2026-12-07T14:00:56.260393+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -80,7 +80,7 @@
         "destination": "Cairns  Check in open 12:50 - 13:50",
         "std": "14:20",
         "etd": "14:20",
-        "status": "Boarding Soon",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -92,9 +92,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:00",
-        "status": "Delayed 5min",
-        "delayed": true
+        "eta": "14:55",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
