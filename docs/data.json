@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:15:39.582465+10:00",
+  "generated_at": "2026-12-07T11:30:53.620161+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -23,8 +23,8 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:25",
-        "status": null,
+        "eta": "12:16",
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
@@ -46,8 +46,12 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:15",
-        "status": null,
+        "eta": "13:33",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "13:15",
+          "slip_min": 18
+        },
         "delayed": false
       },
       "departure": {
@@ -60,7 +64,7 @@
         "status": "Check-in Open",
         "delayed": false
       },
-      "at_risk": false
+      "at_risk": true
     },
     {
       "arrival": {
