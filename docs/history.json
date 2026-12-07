@@ -178972,6 +178972,61 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "15:00",
+        "flights": [
+          {
+            "flight": "JQ842",
+            "kind": "arr",
+            "route": "Melbourne",
+            "scheduled": "08:30",
+            "estimated": "08:24",
+            "status": "Early 6min",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "QN81",
+            "kind": "arr",
+            "route": "Cairns",
+            "scheduled": "13:50",
+            "estimated": "13:38",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "QN82",
+            "kind": "dep",
+            "route": "Cairns  Check in open 12:50 - 13:50",
+            "scheduled": "14:20",
+            "estimated": "14:20",
+            "status": "Departed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:51",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Checkin Open 1:40 Checkin Close 3:05",
+            "scheduled": "15:35",
+            "estimated": "15:35",
+            "status": "Check-in Open",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
