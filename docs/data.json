@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:00:54.267621+10:00",
+  "generated_at": "2026-12-07T15:15:39.202827+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -14,29 +14,6 @@
         "delayed": false
       },
       "departure": null,
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "QN81",
-        "carrier": "QN",
-        "number": 81,
-        "origin": "Cairns",
-        "sta": "13:50",
-        "eta": "13:38",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Check in open 12:50 - 13:50",
-        "std": "14:20",
-        "etd": "14:20",
-        "status": "Departed",
-        "delayed": false
-      },
       "at_risk": false
     },
     {
