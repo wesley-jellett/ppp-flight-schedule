@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:15:40.890864+10:00",
+  "generated_at": "2026-12-07T13:30:52.666206+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -34,7 +34,7 @@
         "destination": "Brisbane  Check in open 11:05 - 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": "Boarding Closed",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -46,8 +46,8 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:29",
-        "status": "On The Way",
+        "eta": "13:26",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -69,7 +69,7 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "13:45",
+        "eta": "13:42",
         "status": "On The Way",
         "delayed": false
       },
@@ -92,9 +92,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:55",
-        "status": null,
-        "delayed": false
+        "eta": "15:00",
+        "status": "Delayed 5min",
+        "delayed": true
       },
       "departure": {
         "flight": "VA1118",
