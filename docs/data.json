@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-08T10:01:01.611792+10:00",
+  "generated_at": "2026-12-08T10:15:43.387493+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ842",
-        "carrier": "JQ",
-        "number": 842,
-        "origin": "Melbourne",
-        "sta": "08:30",
-        "eta": "08:16",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ843",
-        "carrier": "JQ",
-        "number": 843,
-        "destination": "Melbourne",
-        "std": "09:10",
-        "etd": "09:10",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ834",
@@ -34,10 +11,6 @@
         "sta": "12:25",
         "eta": "12:55",
         "status": "Delayed 30min",
-        "eta_slipped": {
-          "prev_eta": "12:25",
-          "slip_min": 30
-        },
         "delayed": true
       },
       "departure": {
@@ -47,7 +20,7 @@
         "destination": "Brisbane",
         "std": "13:05",
         "etd": "13:05",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": true
