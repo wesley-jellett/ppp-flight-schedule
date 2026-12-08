@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:30:51.277309+10:00",
+  "generated_at": "2026-12-08T11:45:39.071609+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,8 +20,8 @@
         "destination": "Brisbane  Check in open 11:05 - 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": "Check-in Open",
-        "delayed": false
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": true
     },
@@ -33,7 +33,7 @@
         "origin": "Sydney",
         "sta": "13:15",
         "eta": "13:15",
-        "status": null,
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
@@ -63,10 +63,14 @@
         "flight": "QN82",
         "carrier": "QN",
         "number": 82,
-        "destination": "Cairns",
+        "destination": "Cairns  Check in open 13:55 - 15:25",
         "std": "14:20",
-        "etd": "14:20",
+        "etd": "15:55",
         "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "14:20",
+          "slip_min": 95
+        },
         "delayed": false
       },
       "at_risk": false
