@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:30:51.132006+10:00",
+  "generated_at": "2026-12-09T14:45:42.711270+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,6 +20,29 @@
         "destination": "Brisbane  Check in closes @ 12:25",
         "std": "13:05",
         "etd": "13:40",
+        "status": "Departed",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ840",
+        "carrier": "JQ",
+        "number": 840,
+        "origin": "Sydney",
+        "sta": "13:15",
+        "eta": "13:07",
+        "status": "Landed",
+        "delayed": false
+      },
+      "departure": {
+        "flight": "JQ841",
+        "carrier": "JQ",
+        "number": 841,
+        "destination": "Sydney  Check in closes @ 13:15",
+        "std": "13:55",
+        "etd": "13:55",
         "status": "Departed",
         "delayed": false
       },
@@ -50,35 +73,12 @@
     },
     {
       "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:07",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ841",
-        "carrier": "JQ",
-        "number": 841,
-        "destination": "Sydney  Check in closes @ 13:15",
-        "std": "13:55",
-        "etd": "13:55",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
         "flight": "VA1117",
         "carrier": "VA",
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:52",
+        "eta": "14:49",
         "status": "On The Way",
         "delayed": false
       },
