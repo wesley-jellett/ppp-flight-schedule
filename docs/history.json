@@ -179306,6 +179306,31 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "15:45",
+        "flights": [
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:50",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Check in opens @ 14:05 & closes @ 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:36",
+            "status": "Relax",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
