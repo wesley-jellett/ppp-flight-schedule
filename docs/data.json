@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:15:43.715629+10:00",
+  "generated_at": "2026-12-09T14:30:51.132006+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -43,7 +43,7 @@
         "destination": "Brisbane  Check in closes @ 14:05",
         "std": "14:45",
         "etd": "14:45",
-        "status": "Boarding",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -78,7 +78,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:51",
+        "eta": "14:52",
         "status": "On The Way",
         "delayed": false
       },
