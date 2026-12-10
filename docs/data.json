@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:45:44.667338+10:00",
+  "generated_at": "2026-12-11T08:00:57.365968+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "08:15",
+        "eta": "08:17",
         "status": "On The Way",
         "delayed": false
       },
@@ -17,7 +17,7 @@
         "flight": "JQ843",
         "carrier": "JQ",
         "number": 843,
-        "destination": "Melbourne",
+        "destination": "Melbourne  Check-in opens 7.10 -Check-in close 8.30",
         "std": "09:10",
         "etd": "09:10",
         "status": "Relax",
@@ -40,7 +40,7 @@
         "flight": "QN86",
         "carrier": "QN",
         "number": 86,
-        "destination": "Cairns",
+        "destination": "Cairns  Check-in open 10.20 - Check-in close 11.20",
         "std": "11:50",
         "etd": "11:50",
         "status": null,
@@ -63,7 +63,7 @@
         "flight": "JQ835",
         "carrier": "JQ",
         "number": 835,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check-in open 11.05 - Check-in close 12.25pm",
         "std": "13:05",
         "etd": "13:05",
         "status": null,
