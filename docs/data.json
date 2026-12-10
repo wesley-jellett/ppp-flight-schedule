@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:00:57.365968+10:00",
+  "generated_at": "2026-12-11T08:15:41.917326+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,8 +9,8 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "08:17",
-        "status": "On The Way",
+        "eta": "08:12",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -20,7 +20,7 @@
         "destination": "Melbourne  Check-in opens 7.10 -Check-in close 8.30",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Relax",
+        "status": "Boarding Soon",
         "delayed": false
       },
       "at_risk": false
@@ -86,7 +86,7 @@
         "flight": "JQ841",
         "carrier": "JQ",
         "number": 841,
-        "destination": "Sydney",
+        "destination": "Sydney  Check-in open 11.55 - Check-in close 1.15pm",
         "std": "13:55",
         "etd": "13:55",
         "status": null,
@@ -109,7 +109,7 @@
         "flight": "JQ837",
         "carrier": "JQ",
         "number": 837,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check-in open 1.45pm - Check-in close 2.05pm",
         "std": "14:45",
         "etd": "14:45",
         "status": null,
@@ -132,7 +132,7 @@
         "flight": "VA1118",
         "carrier": "VA",
         "number": 1118,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check-in open 2.10pm - Check-in close 3.00pm",
         "std": "15:35",
         "etd": "15:35",
         "status": null,
