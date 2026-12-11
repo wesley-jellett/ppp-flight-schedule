@@ -1,29 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:30:53.179435+10:00",
+  "generated_at": "2026-12-11T16:45:45.469337+10:00",
   "airport": "PPP",
-  "pairs": [
-    {
-      "arrival": {
-        "flight": "VA1117",
-        "carrier": "VA",
-        "number": 1117,
-        "origin": "Brisbane",
-        "sta": "14:55",
-        "eta": "15:12",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1118",
-        "carrier": "VA",
-        "number": 1118,
-        "destination": "Brisbane  Check-in open 2.10pm - Check-in close 3.00pm",
-        "std": "15:35",
-        "etd": "15:49",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    }
-  ]
+  "pairs": []
 }
