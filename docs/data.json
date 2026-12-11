@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:45:37.775618+10:00",
+  "generated_at": "2026-12-11T11:00:56.798008+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -17,11 +17,11 @@
         "flight": "QN86",
         "carrier": "QN",
         "number": 86,
-        "destination": "Cairns  Check-in open 10.20 - Check-in close 11.20",
+        "destination": "Cairns  Check-in open 10.20 - Check-in close 1.55pm",
         "std": "11:50",
         "etd": "11:50",
-        "status": "Relax",
-        "delayed": false
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": false
     },
@@ -66,7 +66,7 @@
         "destination": "Sydney  Check-in open 11.55 - Check-in close 1.15pm",
         "std": "13:55",
         "etd": "13:55",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
