@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:30:46.442567+10:00",
+  "generated_at": "2026-12-15T08:45:35.195995+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -10,8 +10,8 @@
         "origin": "Melbourne",
         "sta": "08:30",
         "eta": "08:30",
-        "status": "Delayed",
-        "delayed": true
+        "status": "Landed",
+        "delayed": false
       },
       "departure": {
         "flight": "JQ843",
