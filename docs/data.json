@@ -1,20 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:18:52.359200+10:00",
+  "generated_at": "2026-12-14T23:13:33.407306+10:00",
   "airport": "PPP",
-  "pairs": [
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "VA1118",
-        "carrier": "VA",
-        "number": 1118,
-        "destination": "Brisbane  Check in open 14:20 - 15:00",
-        "std": "15:35",
-        "etd": "18:42",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    }
-  ]
+  "pairs": []
 }
