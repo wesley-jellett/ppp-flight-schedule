@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:30:51.713267+10:00",
+  "generated_at": "2026-12-14T13:45:36.266235+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -46,8 +46,8 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "13:49",
-        "status": "On The Way",
+        "eta": "13:42",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -85,10 +85,6 @@
         "sta": "14:55",
         "eta": "15:25",
         "status": "Delayed 30min",
-        "eta_slipped": {
-          "prev_eta": "14:55",
-          "slip_min": 30
-        },
         "delayed": true
       },
       "departure": {
