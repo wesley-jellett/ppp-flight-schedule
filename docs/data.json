@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:15:39.236796+10:00",
+  "generated_at": "2026-12-14T14:30:44.802238+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Cairns  Check in open 12:50 - 13:50",
         "std": "14:20",
         "etd": "14:20",
-        "status": "Boarding",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -46,8 +46,12 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:40",
-        "status": "Delayed 45min",
+        "eta": "17:23",
+        "status": "Delayed 2h 28min",
+        "eta_slipped": {
+          "prev_eta": "15:40",
+          "slip_min": 103
+        },
         "delayed": true
       },
       "departure": {
@@ -56,8 +60,12 @@
         "number": 1118,
         "destination": "Brisbane  Check in open 14:20 - 15:00",
         "std": "15:35",
-        "etd": "15:54",
+        "etd": "17:58",
         "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "15:54",
+          "slip_min": 124
+        },
         "delayed": false
       },
       "at_risk": false
