@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:15:36.716968+10:00",
+  "generated_at": "2026-12-15T07:30:53.068215+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "08:30",
+        "eta": "08:31",
         "status": "On The Way",
         "delayed": false
       },
@@ -17,10 +17,10 @@
         "flight": "JQ843",
         "carrier": "JQ",
         "number": 843,
-        "destination": "Melbourne",
+        "destination": "Melbourne  Check in open 7:10 - 8:30",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Relax",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -40,7 +40,7 @@
         "flight": "JQ835",
         "carrier": "JQ",
         "number": 835,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check in open 11:05 - 12:25",
         "std": "13:05",
         "etd": "13:05",
         "status": null,
@@ -77,7 +77,7 @@
         "flight": "QN82",
         "carrier": "QN",
         "number": 82,
-        "destination": "Cairns",
+        "destination": "Cairns  Check in open 12:50 - 13:50",
         "std": "14:20",
         "etd": "14:20",
         "status": null,
@@ -91,7 +91,7 @@
         "flight": "JQ839",
         "carrier": "JQ",
         "number": 839,
-        "destination": "Sydney",
+        "destination": "Sydney  Check in open 11:55 - 13:15",
         "std": "13:55",
         "etd": "13:55",
         "status": null,
