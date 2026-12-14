@@ -174899,6 +174899,21 @@
       {
         "at": "16:45",
         "flights": []
+      },
+      {
+        "at": "19:18",
+        "flights": [
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 14:20 - 15:00",
+            "scheduled": "15:35",
+            "estimated": "18:42",
+            "status": "Departed",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
