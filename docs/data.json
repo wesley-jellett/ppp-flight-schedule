@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:45:44.122939+10:00",
+  "generated_at": "2026-12-15T13:01:01.447211+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:21",
+        "eta": "13:22",
         "status": "On The Way",
         "delayed": false
       },
@@ -57,7 +57,7 @@
         "destination": "Cairns  Check in open 12:50 - 13:50",
         "std": "14:20",
         "etd": "14:20",
-        "status": "Relax",
+        "status": "Cancelled",
         "delayed": false
       },
       "at_risk": false
