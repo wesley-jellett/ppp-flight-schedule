@@ -1,44 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:00:51.436738+10:00",
+  "generated_at": "2026-12-16T14:15:36.429295+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:16",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in opens @ 11:05 & closes @ 12:25",
-        "std": "13:05",
-        "etd": "13:05",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:16",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ836",
@@ -57,7 +20,7 @@
         "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
         "std": "14:45",
         "etd": "14:45",
-        "status": "Check-in Open",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -71,7 +34,7 @@
         "destination": "Sydney  Check in opens @ 11:55 & closes @ 13:15",
         "std": "13:55",
         "etd": "14:05",
-        "status": "Boarding",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -83,9 +46,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:10",
-        "status": "Delayed 15min",
-        "delayed": true
+        "eta": "15:15",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
