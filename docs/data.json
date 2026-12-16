@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:00:56.627495+10:00",
+  "generated_at": "2026-12-16T13:15:40.501571+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Brisbane  Check in opens @ 11:05 & closes @ 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": "Boarding Closed",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -32,11 +32,38 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:18",
+        "eta": "13:17",
         "status": "On The Way",
         "delayed": false
       },
       "departure": null,
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ836",
+        "carrier": "JQ",
+        "number": 836,
+        "origin": "Brisbane",
+        "sta": "14:05",
+        "eta": "13:49",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "14:07",
+          "slip_min": -18
+        },
+        "delayed": false
+      },
+      "departure": {
+        "flight": "JQ837",
+        "carrier": "JQ",
+        "number": 837,
+        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
+        "std": "14:45",
+        "etd": "14:45",
+        "status": "Check-in Open",
+        "delayed": false
+      },
       "at_risk": false
     },
     {
@@ -49,29 +76,6 @@
         "std": "13:55",
         "etd": "14:05",
         "status": "Check-in Open",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ836",
-        "carrier": "JQ",
-        "number": 836,
-        "origin": "Brisbane",
-        "sta": "14:05",
-        "eta": "14:07",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ837",
-        "carrier": "JQ",
-        "number": 837,
-        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
-        "std": "14:45",
-        "etd": "14:45",
-        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
