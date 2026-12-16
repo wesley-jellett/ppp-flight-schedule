@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:01:01.203091+10:00",
+  "generated_at": "2026-12-17T09:15:38.402032+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Melbourne",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Final Call",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
