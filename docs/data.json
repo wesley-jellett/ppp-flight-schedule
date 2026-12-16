@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:15:38.487321+10:00",
+  "generated_at": "2026-12-16T16:30:51.498167+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Brisbane  Check in opens @ 14:05 & closes @ 15:05",
         "std": "15:35",
         "etd": "15:52",
-        "status": "Boarding Closed",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
