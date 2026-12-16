@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:00:57.604195+10:00",
+  "generated_at": "2026-12-16T10:15:35.006862+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,9 +9,9 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "10:44",
-        "status": "Delayed 2h 14min",
-        "delayed": true
+        "eta": "10:42",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "JQ843",
@@ -43,7 +43,7 @@
         "destination": "Brisbane  Check in opens @ 11:05 & closes @ 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
