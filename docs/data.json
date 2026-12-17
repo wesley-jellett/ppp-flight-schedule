@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:45:38.648982+10:00",
+  "generated_at": "2026-12-17T11:00:56.329174+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -48,7 +48,7 @@
         "destination": "Sydney  CHECK IN IPENS AT 11:55am ANCE CLOSES AT 1:15pm",
         "std": "13:55",
         "etd": "13:55",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
