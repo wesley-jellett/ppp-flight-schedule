@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:15:46.560226+10:00",
+  "generated_at": "2026-12-18T09:30:50.367701+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -55,9 +55,9 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:25",
-        "status": null,
-        "delayed": false
+        "eta": "12:35",
+        "status": "Delayed 10min",
+        "delayed": true
       },
       "departure": {
         "flight": "JQ835",
@@ -65,9 +65,9 @@
         "number": 835,
         "destination": "Brisbane  Check in open 11:05 until 12:25",
         "std": "13:05",
-        "etd": "13:05",
-        "status": null,
-        "delayed": false
+        "etd": "13:10",
+        "status": "Delayed 5min",
+        "delayed": true
       },
       "at_risk": false
     },
