@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:00:56.329174+10:00",
+  "generated_at": "2026-12-17T11:15:37.036037+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Brisbane  CHECK IN OPENS AT 11:05am CLOSES AT 12:25pm",
         "std": "13:05",
         "etd": "13:05",
-        "status": "Relax",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -45,10 +45,10 @@
         "flight": "JQ839",
         "carrier": "JQ",
         "number": 839,
-        "destination": "Sydney  CHECK IN IPENS AT 11:55am ANCE CLOSES AT 1:15pm",
+        "destination": "Sydney  CHECK IN OPENS AT 11:55am ANCE CLOSES AT 1:15pm",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Relax",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
