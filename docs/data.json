@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:30:54.634675+10:00",
+  "generated_at": "2026-12-17T13:45:35.450188+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -48,7 +48,7 @@
         "destination": "Sydney  CHECK IN OPENS AT 11:55am AND CLOSES AT 1:15pm",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Boarding",
+        "status": "Final Call",
         "delayed": false
       },
       "at_risk": false
