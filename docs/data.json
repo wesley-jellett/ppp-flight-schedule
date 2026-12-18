@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:31:10.493418+10:00",
+  "generated_at": "2026-12-18T11:45:40.808435+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,9 +20,23 @@
         "destination": "Cairns  Check in open 10:20 until 11:20",
         "std": "11:50",
         "etd": "11:50",
-        "status": "Relax",
+        "status": "Boarding",
         "delayed": false
       },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ840",
+        "carrier": "JQ",
+        "number": 840,
+        "origin": "Sydney",
+        "sta": "13:15",
+        "eta": "13:15",
+        "status": "On The Way",
+        "delayed": false
+      },
+      "departure": null,
       "at_risk": false
     },
     {
@@ -46,20 +60,6 @@
         "status": "Relax",
         "delayed": false
       },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:23",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": null,
       "at_risk": false
     },
     {
@@ -94,7 +94,7 @@
         "destination": "Brisbane  Check in open 12:45 until 14:05",
         "std": "14:45",
         "etd": "14:45",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
