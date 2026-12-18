@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-18T15:30:43.829723+10:00",
+  "generated_at": "2026-12-18T15:45:43.409594+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ836",
-        "carrier": "JQ",
-        "number": 836,
-        "origin": "Brisbane",
-        "sta": "14:05",
-        "eta": "14:10",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ837",
-        "carrier": "JQ",
-        "number": 837,
-        "destination": "Brisbane  Check in open 12:45 until 14:05",
-        "std": "14:45",
-        "etd": "14:50",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "VA1117",
@@ -32,8 +9,8 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:35",
-        "status": "On The Way",
+        "eta": "15:36",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
