@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:15:41.767272+10:00",
+  "generated_at": "2026-12-18T12:30:50.693923+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,38 +32,11 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:23",
+        "eta": "13:11",
         "status": "On The Way",
         "delayed": false
       },
       "departure": null,
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "13:55",
-        "status": "Delayed 1h 30min",
-        "eta_slipped": {
-          "prev_eta": "13:40",
-          "slip_min": 15
-        },
-        "delayed": true
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in open 11:05 until 14:00",
-        "std": "13:05",
-        "etd": "13:55",
-        "status": "Check-in Open",
-        "delayed": false
-      },
       "at_risk": false
     },
     {
@@ -76,6 +49,33 @@
         "std": "13:55",
         "etd": "13:55",
         "status": "Check-in Open",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ834",
+        "carrier": "JQ",
+        "number": 834,
+        "origin": "Brisbane",
+        "sta": "12:25",
+        "eta": "14:05",
+        "status": "Delayed 1h 40min",
+        "delayed": true
+      },
+      "departure": {
+        "flight": "JQ835",
+        "carrier": "JQ",
+        "number": 835,
+        "destination": "Brisbane  Check in open 11:05 until 14:00",
+        "std": "13:05",
+        "etd": "14:40",
+        "status": "Check-in Open",
+        "etd_slipped": {
+          "prev_etd": "13:55",
+          "slip_min": 45
+        },
         "delayed": false
       },
       "at_risk": false
