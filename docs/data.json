@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:15:40.524034+10:00",
+  "generated_at": "2026-12-18T14:30:50.143236+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -57,7 +57,7 @@
         "destination": "Brisbane  Check in open 12:45 until 14:05",
         "std": "14:45",
         "etd": "14:45",
-        "status": "Check-in Open",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -69,9 +69,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:40",
-        "status": "Delayed 45min",
-        "delayed": true
+        "eta": "15:48",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
@@ -79,8 +79,12 @@
         "number": 1118,
         "destination": "Brisbane  Check in open 14:00 until 15:05",
         "std": "15:35",
-        "etd": "15:45",
+        "etd": "16:21",
         "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "15:45",
+          "slip_min": 36
+        },
         "delayed": false
       },
       "at_risk": false
