@@ -172321,6 +172321,51 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "16:15",
+        "flights": [
+          {
+            "flight": "JQ840",
+            "kind": "arr",
+            "route": "Sydney",
+            "scheduled": "13:15",
+            "estimated": "14:10",
+            "status": "Delayed 55min",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:57",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Open 13:40 close 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:39",
+            "status": "Departed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  Open 11:55 close 13:15. DIVERTED TO BRISBANE",
+            "scheduled": "13:55",
+            "estimated": "16:45",
+            "status": "Delayed",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
