@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:00:57.233049+10:00",
+  "generated_at": "2026-12-22T08:15:59.286065+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "08:22",
+        "eta": "08:20",
         "status": "On The Way",
         "delayed": false
       },
@@ -100,7 +100,7 @@
         "flight": "QN82",
         "carrier": "QN",
         "number": 82,
-        "destination": "Cairns",
+        "destination": "Cairns  Check in open 12:50 - 13:50",
         "std": "14:20",
         "etd": "14:20",
         "status": null,
@@ -137,7 +137,7 @@
         "flight": "VA1118",
         "carrier": "VA",
         "number": 1118,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check in open 13:40 - 15:05",
         "std": "15:35",
         "etd": "15:35",
         "status": null,
