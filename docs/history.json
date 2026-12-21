@@ -171661,6 +171661,91 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "14:01",
+        "flights": [
+          {
+            "flight": "JQ840",
+            "kind": "arr",
+            "route": "Sydney",
+            "scheduled": "13:15",
+            "estimated": "14:10",
+            "status": "On The Way",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ836",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:05",
+            "estimated": "14:35",
+            "status": "On The Way",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ837",
+            "kind": "dep",
+            "route": "Brisbane  Open 12:45 close 14:05",
+            "scheduled": "14:45",
+            "estimated": "15:15",
+            "status": "Check-in Open",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "QN81",
+            "kind": "arr",
+            "route": "Cairns",
+            "scheduled": "13:50",
+            "estimated": "14:47",
+            "status": "On The Way",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "QN82",
+            "kind": "dep",
+            "route": "Cairns  Open 12:50 close 13:50",
+            "scheduled": "14:20",
+            "estimated": "15:20",
+            "status": "Delayed",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:56",
+            "status": "On The Way",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Open 13:40 close 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:35",
+            "status": "Relax",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  Open 11:55 close 13:15. DIVERTED TO BRISBANE",
+            "scheduled": "13:55",
+            "estimated": "16:45",
+            "status": "Delayed",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }

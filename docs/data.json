@@ -1,57 +1,7 @@
 {
-  "generated_at": "2026-12-21T13:45:42.865640+10:00",
+  "generated_at": "2026-12-21T14:01:02.825483+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:24",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Open 11:05 close 12:25",
-        "std": "13:05",
-        "etd": "13:05",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "QN81",
-        "carrier": "QN",
-        "number": 81,
-        "origin": "Cairns",
-        "sta": "13:50",
-        "eta": "13:50",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN82",
-        "carrier": "QN",
-        "number": 82,
-        "destination": "Cairns  Open 12:50 close 13:50",
-        "std": "14:20",
-        "etd": "15:20",
-        "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "14:20",
-          "slip_min": 60
-        },
-        "delayed": true
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ840",
@@ -73,7 +23,7 @@
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:37",
+        "eta": "14:35",
         "status": "On The Way",
         "delayed": false
       },
@@ -83,9 +33,36 @@
         "number": 837,
         "destination": "Brisbane  Open 12:45 close 14:05",
         "std": "14:45",
-        "etd": "15:05",
+        "etd": "15:15",
         "status": "Check-in Open",
         "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "QN81",
+        "carrier": "QN",
+        "number": 81,
+        "origin": "Cairns",
+        "sta": "13:50",
+        "eta": "14:47",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "13:50",
+          "slip_min": 57
+        },
+        "delayed": false
+      },
+      "departure": {
+        "flight": "QN82",
+        "carrier": "QN",
+        "number": 82,
+        "destination": "Cairns  Open 12:50 close 13:50",
+        "std": "14:20",
+        "etd": "15:20",
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": false
     },
@@ -96,9 +73,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:59",
-        "status": "Delayed 4min",
-        "delayed": true
+        "eta": "14:56",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
@@ -120,7 +97,7 @@
         "number": 839,
         "destination": "Sydney  Open 11:55 close 13:15. DIVERTED TO BRISBANE",
         "std": "13:55",
-        "etd": "16:35",
+        "etd": "16:45",
         "status": "Delayed",
         "delayed": true
       },
