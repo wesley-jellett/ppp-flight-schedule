@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:45:41.525941+10:00",
+  "generated_at": "2026-12-21T16:01:17.116459+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -14,29 +14,6 @@
         "delayed": true
       },
       "departure": null,
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ836",
-        "carrier": "JQ",
-        "number": 836,
-        "origin": "Brisbane",
-        "sta": "14:05",
-        "eta": "14:35",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ837",
-        "carrier": "JQ",
-        "number": 837,
-        "destination": "Brisbane  Open 12:45 close 14:05",
-        "std": "14:45",
-        "etd": "15:15",
-        "status": "Boarding",
-        "delayed": false
-      },
       "at_risk": false
     },
     {
@@ -57,7 +34,7 @@
         "destination": "Cairns  Open 12:50 close 13:50",
         "std": "14:20",
         "etd": "15:20",
-        "status": "Relax",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -80,7 +57,7 @@
         "destination": "Brisbane  Open 13:40 close 15:05",
         "std": "15:35",
         "etd": "15:39",
-        "status": "Boarding",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
