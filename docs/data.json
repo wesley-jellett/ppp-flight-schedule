@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:15:43.670577+10:00",
+  "generated_at": "2026-12-21T14:30:51.194081+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -23,7 +23,7 @@
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:35",
+        "eta": "14:38",
         "status": "On The Way",
         "delayed": false
       },
@@ -41,35 +41,12 @@
     },
     {
       "arrival": {
-        "flight": "VA1117",
-        "carrier": "VA",
-        "number": 1117,
-        "origin": "Brisbane",
-        "sta": "14:55",
-        "eta": "14:56",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1118",
-        "carrier": "VA",
-        "number": 1118,
-        "destination": "Brisbane  Open 13:40 close 15:05",
-        "std": "15:35",
-        "etd": "15:35",
-        "status": "Check-in Open",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
         "flight": "QN81",
         "carrier": "QN",
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "14:58",
+        "eta": "14:56",
         "status": "On The Way",
         "delayed": false
       },
@@ -82,6 +59,29 @@
         "etd": "15:20",
         "status": "Delayed",
         "delayed": true
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "VA1117",
+        "carrier": "VA",
+        "number": 1117,
+        "origin": "Brisbane",
+        "sta": "14:55",
+        "eta": "14:59",
+        "status": "On The Way",
+        "delayed": false
+      },
+      "departure": {
+        "flight": "VA1118",
+        "carrier": "VA",
+        "number": 1118,
+        "destination": "Brisbane  Open 13:40 close 15:05",
+        "std": "15:35",
+        "etd": "15:39",
+        "status": "Check-in Open",
+        "delayed": false
       },
       "at_risk": false
     },
