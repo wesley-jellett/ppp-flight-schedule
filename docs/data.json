@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:31:07.781546+10:00",
+  "generated_at": "2026-12-21T13:45:42.865640+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -42,9 +42,13 @@
         "number": 82,
         "destination": "Cairns  Open 12:50 close 13:50",
         "std": "14:20",
-        "etd": "14:20",
-        "status": "Check-in Open",
-        "delayed": false
+        "etd": "15:20",
+        "status": "Delayed",
+        "etd_slipped": {
+          "prev_etd": "14:20",
+          "slip_min": 60
+        },
+        "delayed": true
       },
       "at_risk": false
     },
@@ -71,10 +75,6 @@
         "sta": "14:05",
         "eta": "14:37",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "14:05",
-          "slip_min": 32
-        },
         "delayed": false
       },
       "departure": {
@@ -85,10 +85,6 @@
         "std": "14:45",
         "etd": "15:05",
         "status": "Check-in Open",
-        "etd_slipped": {
-          "prev_etd": "14:45",
-          "slip_min": 20
-        },
         "delayed": false
       },
       "at_risk": false
@@ -126,10 +122,6 @@
         "std": "13:55",
         "etd": "16:35",
         "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "13:55",
-          "slip_min": 160
-        },
         "delayed": true
       },
       "at_risk": false
