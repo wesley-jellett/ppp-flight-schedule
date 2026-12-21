@@ -172366,6 +172366,31 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "16:30",
+        "flights": [
+          {
+            "flight": "JQ840",
+            "kind": "arr",
+            "route": "Sydney",
+            "scheduled": "13:15",
+            "estimated": "14:10",
+            "status": "Delayed 55min",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  Open 11:55 close 13:15. DIVERTED TO BRISBANE",
+            "scheduled": "13:55",
+            "estimated": "16:45",
+            "status": "Boarding",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
