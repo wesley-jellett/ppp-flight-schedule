@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:31:12.527257+10:00",
+  "generated_at": "2026-12-23T07:45:45.418767+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,11 +9,11 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "09:25",
+        "eta": "08:30",
         "status": "On The Way",
         "eta_slipped": {
-          "prev_eta": "08:30",
-          "slip_min": 55
+          "prev_eta": "09:25",
+          "slip_min": -55
         },
         "delayed": false
       },
@@ -23,11 +23,11 @@
         "number": 843,
         "destination": "Melbourne  open 7:10 close 8:30",
         "std": "09:10",
-        "etd": "10:15",
+        "etd": "11:00",
         "status": "Relax",
         "etd_slipped": {
-          "prev_etd": "09:10",
-          "slip_min": 65
+          "prev_etd": "10:15",
+          "slip_min": 45
         },
         "delayed": false
       },
@@ -51,7 +51,7 @@
         "destination": "Brisbane  open 9:05 close 10:05",
         "std": "10:35",
         "etd": "10:35",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
