@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-22T14:30:52.109945+10:00",
+  "generated_at": "2026-12-22T14:45:39.870285+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:35",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "QN81",
@@ -24,7 +10,7 @@
         "origin": "Cairns",
         "sta": "13:50",
         "eta": "13:50",
-        "status": "Landed",
+        "status": null,
         "delayed": false
       },
       "departure": {
