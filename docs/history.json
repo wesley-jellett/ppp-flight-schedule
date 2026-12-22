@@ -172487,6 +172487,31 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "16:45",
+        "flights": [
+          {
+            "flight": "QN81",
+            "kind": "arr",
+            "route": "Cairns",
+            "scheduled": "13:50",
+            "estimated": "13:50",
+            "status": null,
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "QN82",
+            "kind": "dep",
+            "route": "Cairns  Check in open 12:50 - 17:25",
+            "scheduled": "14:20",
+            "estimated": "17:55",
+            "status": "Delayed",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
