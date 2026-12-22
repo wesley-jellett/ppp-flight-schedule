@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:30:50.090804+10:00",
+  "generated_at": "2026-12-23T08:45:45.496863+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -42,9 +42,13 @@
         "number": 843,
         "destination": "Melbourne  open 7:10 close 8:30",
         "std": "09:10",
-        "etd": "11:00",
-        "status": "Relax",
-        "delayed": false
+        "etd": "11:35",
+        "status": "Delayed",
+        "etd_slipped": {
+          "prev_etd": "11:00",
+          "slip_min": 35
+        },
+        "delayed": true
       },
       "at_risk": false
     },
