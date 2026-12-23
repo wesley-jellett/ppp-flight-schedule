@@ -1,20 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:30:46.212566+10:00",
+  "generated_at": "2026-12-23T15:45:38.249442+10:00",
   "airport": "PPP",
-  "pairs": [
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney  open 11:55 close 14:00",
-        "std": "13:55",
-        "etd": "14:50",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    }
-  ]
+  "pairs": []
 }
