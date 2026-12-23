@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:45:40.110346+10:00",
+  "generated_at": "2026-12-23T15:00:53.643901+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -26,20 +26,6 @@
       "at_risk": false
     },
     {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "14:11",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
-    {
       "arrival": null,
       "departure": {
         "flight": "JQ839",
@@ -48,7 +34,7 @@
         "destination": "Sydney  open 11:55 close 14:00",
         "std": "13:55",
         "etd": "14:50",
-        "status": "Boarding Soon",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
