@@ -172456,6 +172456,21 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "15:30",
+        "flights": [
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  open 11:55 close 14:00",
+            "scheduled": "13:55",
+            "estimated": "14:50",
+            "status": "Departed",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
