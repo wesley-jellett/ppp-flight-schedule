@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:15:41.809516+10:00",
+  "generated_at": "2026-12-23T10:30:49.908389+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Brisbane  open 9:05 close 10:05",
         "std": "10:35",
         "etd": "10:40",
-        "status": "Boarding Soon",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -32,7 +32,7 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "11:02",
+        "eta": "11:00",
         "status": "On The Way",
         "delayed": false
       },
@@ -78,25 +78,15 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:35",
-        "status": "Delayed 20min",
+        "eta": "13:50",
+        "status": "Delayed 35min",
+        "eta_slipped": {
+          "prev_eta": "13:35",
+          "slip_min": 15
+        },
         "delayed": true
       },
       "departure": null,
-      "at_risk": false
-    },
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney  open 11:55 close 13:15",
-        "std": "13:55",
-        "etd": "13:55",
-        "status": null,
-        "delayed": false
-      },
       "at_risk": false
     },
     {
@@ -119,6 +109,24 @@
         "etd": "14:45",
         "status": null,
         "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": null,
+      "departure": {
+        "flight": "JQ839",
+        "carrier": "JQ",
+        "number": 839,
+        "destination": "Sydney  open 11:55 close 13:15",
+        "std": "13:55",
+        "etd": "14:15",
+        "status": "Delayed 20min",
+        "etd_slipped": {
+          "prev_etd": "13:55",
+          "slip_min": 20
+        },
+        "delayed": true
       },
       "at_risk": false
     }
