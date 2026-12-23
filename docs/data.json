@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:45:39.288632+10:00",
+  "generated_at": "2026-12-24T09:00:57.742369+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Melbourne  Check in open at 7:10 close at 8:30",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Final Call",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -32,7 +32,7 @@
         "number": 1113,
         "origin": "Brisbane",
         "sta": "09:55",
-        "eta": "09:45",
+        "eta": "09:46",
         "status": "On The Way",
         "delayed": false
       },
