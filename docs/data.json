@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-23T11:15:52.620737+10:00",
+  "generated_at": "2026-12-23T11:30:51.167082+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "VA1113",
-        "carrier": "VA",
-        "number": 1113,
-        "origin": "Brisbane",
-        "sta": "09:55",
-        "eta": "10:00",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1114",
-        "carrier": "VA",
-        "number": 1114,
-        "destination": "Brisbane  open 9:05 close 10:05",
-        "std": "10:35",
-        "etd": "10:40",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ842",
@@ -43,7 +20,7 @@
         "destination": "Melbourne  CHECK IN CLOSES 10:50am",
         "std": "09:10",
         "etd": "11:35",
-        "status": "Boarding Soon",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -56,8 +33,8 @@
         "origin": "Brisbane",
         "sta": "12:25",
         "eta": "12:40",
-        "status": "Delayed 15min",
-        "delayed": true
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "JQ835",
@@ -78,8 +55,8 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:50",
-        "status": "Delayed 35min",
+        "eta": "13:55",
+        "status": "Delayed 40min",
         "delayed": true
       },
       "departure": null,
