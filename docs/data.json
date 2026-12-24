@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:15:44.000497+10:00",
+  "generated_at": "2026-12-24T12:30:48.176712+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,10 +11,6 @@
         "sta": "12:25",
         "eta": "12:55",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "12:35",
-          "slip_min": 20
-        },
         "delayed": false
       },
       "departure": {
@@ -52,8 +48,8 @@
         "destination": "Sydney  Check in open at 11:55 close at 13:15",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Check-in Open",
-        "delayed": false
+        "status": "Delayed",
+        "delayed": true
       },
       "at_risk": false
     },
