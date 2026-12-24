@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:30:51.919986+10:00",
+  "generated_at": "2026-12-24T13:45:40.219001+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -33,7 +33,7 @@
         "origin": "Sydney",
         "sta": "13:15",
         "eta": "13:29",
-        "status": "On The Way",
+        "status": "Landed",
         "delayed": false
       },
       "departure": null,
@@ -56,11 +56,11 @@
         "number": 1118,
         "destination": "Brisbane  Check in open at 13:40 close at 15:05",
         "std": "15:35",
-        "etd": "15:35",
+        "etd": "15:48",
         "status": "Relax",
         "delayed": false
       },
-      "at_risk": true
+      "at_risk": false
     },
     {
       "arrival": null,
@@ -68,7 +68,7 @@
         "flight": "JQ839",
         "carrier": "JQ",
         "number": 839,
-        "destination": "Sydney  Check in open at 11:55 close at 13:15",
+        "destination": "Sydney  Check in open at 11:55 close at 15:20",
         "std": "13:55",
         "etd": "16:00",
         "status": "Delayed",
