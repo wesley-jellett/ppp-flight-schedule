@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:45:39.094495+10:00",
+  "generated_at": "2026-12-24T12:01:01.087388+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:20",
+        "eta": "13:15",
         "status": "On The Way",
         "delayed": false
       },
@@ -48,7 +48,7 @@
         "destination": "Sydney  Check in open at 11:55 close at 13:15",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Relax",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
