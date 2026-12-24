@@ -172326,6 +172326,41 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "15:01",
+        "flights": [
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "15:10",
+            "status": "On The Way",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Check in open at 13:40 close at 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:47",
+            "status": "Relax",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  Check in open at 11:55 close at 15:20",
+            "scheduled": "13:55",
+            "estimated": "16:50",
+            "status": "Delayed",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
