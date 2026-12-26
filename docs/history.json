@@ -1,183 +1,4 @@
 {
-  "2026-09-26": {
-    "date": "2026-09-26",
-    "snapshots": [
-      {
-        "at": "09:45",
-        "flights": [
-          {
-            "flight": "JQ832",
-            "kind": "arr",
-            "route": "Melbourne",
-            "scheduled": "10:35",
-            "estimated": "10:40",
-            "status": "On The Way",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ833",
-            "kind": "dep",
-            "route": "Melbourne",
-            "scheduled": "11:15",
-            "estimated": "11:15",
-            "status": "Relax",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ834",
-            "kind": "arr",
-            "route": "Brisbane",
-            "scheduled": "11:35",
-            "estimated": "11:35",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ835",
-            "kind": "dep",
-            "route": "Brisbane",
-            "scheduled": "12:15",
-            "estimated": "12:15",
-            "status": "Relax",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ840",
-            "kind": "arr",
-            "route": "Sydney",
-            "scheduled": "14:05",
-            "estimated": "14:05",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ841",
-            "kind": "dep",
-            "route": "Sydney",
-            "scheduled": "14:45",
-            "estimated": "14:45",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ836",
-            "kind": "arr",
-            "route": "Brisbane",
-            "scheduled": "14:30",
-            "estimated": "14:30",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ837",
-            "kind": "dep",
-            "route": "Brisbane",
-            "scheduled": "15:10",
-            "estimated": "15:10",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "VA1117",
-            "kind": "arr",
-            "route": "Brisbane",
-            "scheduled": "14:35",
-            "estimated": "14:35",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "VA1118",
-            "kind": "dep",
-            "route": "Brisbane",
-            "scheduled": "15:15",
-            "estimated": "15:15",
-            "status": null,
-            "delayed": false,
-            "at_risk": false
-          }
-        ]
-      },
-      {
-        "at": "14:15",
-        "flights": [
-          {
-            "flight": "JQ840",
-            "kind": "arr",
-            "route": "Sydney",
-            "scheduled": "14:05",
-            "estimated": "13:54",
-            "status": "Landed",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ841",
-            "kind": "dep",
-            "route": "Sydney",
-            "scheduled": "14:45",
-            "estimated": "14:45",
-            "status": "Boarding",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "VA1117",
-            "kind": "arr",
-            "route": "Brisbane",
-            "scheduled": "14:35",
-            "estimated": "14:20",
-            "status": "On The Way",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "VA1118",
-            "kind": "dep",
-            "route": "Brisbane",
-            "scheduled": "15:15",
-            "estimated": "15:15",
-            "status": "Relax",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ836",
-            "kind": "arr",
-            "route": "Brisbane",
-            "scheduled": "14:30",
-            "estimated": "14:34",
-            "status": "On The Way",
-            "delayed": false,
-            "at_risk": false
-          },
-          {
-            "flight": "JQ837",
-            "kind": "dep",
-            "route": "Brisbane",
-            "scheduled": "15:10",
-            "estimated": "15:10",
-            "status": "Relax",
-            "delayed": false,
-            "at_risk": false
-          }
-        ]
-      },
-      {
-        "at": "19:28",
-        "flights": []
-      }
-    ]
-  },
   "2026-09-27": {
     "date": "2026-09-27",
     "snapshots": [
@@ -171054,6 +170875,96 @@
       {
         "at": "16:45",
         "flights": []
+      }
+    ]
+  },
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "snapshots": [
+      {
+        "at": "10:50",
+        "flights": [
+          {
+            "flight": "VA1113",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "09:55",
+            "estimated": "09:46",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1114",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 8.55 Check in close 10.05",
+            "scheduled": "10:35",
+            "estimated": "10:35",
+            "status": "Boarding Closed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ834",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "12:25",
+            "estimated": "12:25",
+            "status": null,
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ835",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 11.05 Check in close 12.25",
+            "scheduled": "13:05",
+            "estimated": "13:05",
+            "status": "Relax",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ840",
+            "kind": "arr",
+            "route": "Sydney",
+            "scheduled": "13:15",
+            "estimated": "13:15",
+            "status": null,
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ839",
+            "kind": "dep",
+            "route": "Sydney  Check in open 11.55 Check in close 13.15",
+            "scheduled": "13:55",
+            "estimated": "13:55",
+            "status": null,
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:59",
+            "status": "Delayed 4min",
+            "delayed": true,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  Check in open 13:40 check in close 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:35",
+            "status": null,
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
