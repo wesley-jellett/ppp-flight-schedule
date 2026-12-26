@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-26T10:50:11.201928+10:00",
+  "generated_at": "2026-12-26T15:11:22.799241+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "VA1113",
-        "carrier": "VA",
-        "number": 1113,
-        "origin": "Brisbane",
-        "sta": "09:55",
-        "eta": "09:46",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1114",
-        "carrier": "VA",
-        "number": 1114,
-        "destination": "Brisbane  Check in open 8.55 Check in close 10.05",
-        "std": "10:35",
-        "etd": "10:35",
-        "status": "Boarding Closed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ834",
@@ -32,46 +9,26 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:25",
-        "status": null,
-        "delayed": false
+        "eta": "13:27",
+        "status": "Delayed 1h 2min",
+        "eta_slipped": {
+          "prev_eta": "12:25",
+          "slip_min": 62
+        },
+        "delayed": true
       },
       "departure": {
         "flight": "JQ835",
         "carrier": "JQ",
         "number": 835,
-        "destination": "Brisbane  Check in open 11.05 Check in close 12.25",
+        "destination": "Brisbane  Check in open 11.05 Check in close 15:45",
         "std": "13:05",
-        "etd": "13:05",
-        "status": "Relax",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:15",
-        "status": null,
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney  Check in open 11.55 Check in close 13.15",
-        "std": "13:55",
-        "etd": "13:55",
-        "status": null,
+        "etd": "16:55",
+        "status": "Check-in Open",
+        "etd_slipped": {
+          "prev_etd": "13:05",
+          "slip_min": 230
+        },
         "delayed": false
       },
       "at_risk": false
@@ -83,9 +40,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:59",
-        "status": "Delayed 4min",
-        "delayed": true
+        "eta": "15:09",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
@@ -93,8 +50,12 @@
         "number": 1118,
         "destination": "Brisbane  Check in open 13:40 check in close 15:05",
         "std": "15:35",
-        "etd": "15:35",
-        "status": null,
+        "etd": "15:51",
+        "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "15:35",
+          "slip_min": 16
+        },
         "delayed": false
       },
       "at_risk": false
