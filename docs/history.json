@@ -171010,6 +171010,21 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "21:52",
+        "flights": [
+          {
+            "flight": "JQ834",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "12:25",
+            "estimated": "13:27",
+            "status": "Delayed 1h 2min",
+            "delayed": true,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
