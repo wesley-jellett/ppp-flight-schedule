@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-28T13:45:41.553785+10:00",
+  "generated_at": "2026-12-28T14:00:59.812319+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:18",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in opens @ 11:05 & closes @ 12:25",
-        "std": "13:05",
-        "etd": "13:05",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ840",
@@ -40,13 +17,27 @@
       "at_risk": false
     },
     {
+      "arrival": null,
+      "departure": {
+        "flight": "JQ839",
+        "carrier": "JQ",
+        "number": 839,
+        "destination": "Sydney  Check in opens @ 11:55 & closes @ 13:15",
+        "std": "13:55",
+        "etd": "14:05",
+        "status": "Boarding",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
       "arrival": {
         "flight": "JQ836",
         "carrier": "JQ",
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:05",
+        "eta": "14:15",
         "status": "On The Way",
         "delayed": false
       },
@@ -56,23 +47,13 @@
         "number": 837,
         "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
         "std": "14:45",
-        "etd": "14:45",
+        "etd": "15:40",
         "status": "Delayed",
+        "etd_slipped": {
+          "prev_etd": "14:45",
+          "slip_min": 55
+        },
         "delayed": true
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney  Check in opens @ 11:55 & closes @ 13:15",
-        "std": "13:55",
-        "etd": "14:05",
-        "status": "Boarding Soon",
-        "delayed": false
       },
       "at_risk": false
     },
@@ -83,7 +64,7 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "14:26",
+        "eta": "14:34",
         "status": "On The Way",
         "delayed": false
       },
@@ -94,7 +75,7 @@
         "destination": "Cairns  Check in opens @ 12:50 & closes @ 13:50",
         "std": "14:20",
         "etd": "14:55",
-        "status": "Check-in Open",
+        "status": "Check-in Closed",
         "delayed": false
       },
       "at_risk": false
@@ -106,7 +87,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:43",
+        "eta": "14:40",
         "status": "On The Way",
         "delayed": false
       },
