@@ -1,19 +1,32 @@
 {
-  "generated_at": "2026-12-28T14:00:59.812319+10:00",
+  "generated_at": "2026-12-28T14:15:39.436853+10:00",
   "airport": "PPP",
   "pairs": [
     {
       "arrival": {
-        "flight": "JQ840",
+        "flight": "JQ836",
         "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:18",
+        "number": 836,
+        "origin": "Brisbane",
+        "sta": "14:05",
+        "eta": "14:05",
         "status": "Landed",
         "delayed": false
       },
-      "departure": null,
+      "departure": {
+        "flight": "JQ837",
+        "carrier": "JQ",
+        "number": 837,
+        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
+        "std": "14:45",
+        "etd": "14:45",
+        "status": "Delayed",
+        "etd_slipped": {
+          "prev_etd": "15:40",
+          "slip_min": -55
+        },
+        "delayed": true
+      },
       "at_risk": false
     },
     {
@@ -32,39 +45,12 @@
     },
     {
       "arrival": {
-        "flight": "JQ836",
-        "carrier": "JQ",
-        "number": 836,
-        "origin": "Brisbane",
-        "sta": "14:05",
-        "eta": "14:15",
-        "status": "On The Way",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ837",
-        "carrier": "JQ",
-        "number": 837,
-        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
-        "std": "14:45",
-        "etd": "15:40",
-        "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "14:45",
-          "slip_min": 55
-        },
-        "delayed": true
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
         "flight": "QN81",
         "carrier": "QN",
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "14:34",
+        "eta": "14:32",
         "status": "On The Way",
         "delayed": false
       },
@@ -87,7 +73,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:40",
+        "eta": "14:41",
         "status": "On The Way",
         "delayed": false
       },
