@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:15:46.247211+10:00",
+  "generated_at": "2026-12-29T08:30:53.451901+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -17,7 +17,7 @@
         "flight": "JQ843",
         "carrier": "JQ",
         "number": 843,
-        "destination": "Melbourne  Check in open 7:15 - 9:00",
+        "destination": "Melbourne  Check in open 7:15 - 9:05",
         "std": "09:10",
         "etd": "09:40",
         "status": "Delayed",
