@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:30:54.379713+10:00",
+  "generated_at": "2026-12-29T07:46:02.525979+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,24 +11,16 @@
         "sta": "08:30",
         "eta": "09:21",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "08:30",
-          "slip_min": 51
-        },
         "delayed": false
       },
       "departure": {
         "flight": "JQ843",
         "carrier": "JQ",
         "number": 843,
-        "destination": "Melbourne",
+        "destination": "Melbourne  Check in open 7:15 - 9:00",
         "std": "09:10",
         "etd": "09:40",
         "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "09:10",
-          "slip_min": 30
-        },
         "delayed": true
       },
       "at_risk": false
@@ -48,10 +40,10 @@
         "flight": "VA1114",
         "carrier": "VA",
         "number": 1114,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check in open 9:05 - 9:55",
         "std": "10:35",
         "etd": "10:35",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
