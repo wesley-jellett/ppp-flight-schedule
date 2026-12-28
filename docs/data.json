@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:45:46.866458+10:00",
+  "generated_at": "2026-12-28T15:00:54.128208+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney  Check in opens @ 11:55 & closes @ 13:15",
-        "std": "13:55",
-        "etd": "14:05",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "QN81",
@@ -34,7 +20,7 @@
         "destination": "Cairns  Check in opens @ 12:50 & closes @ 13:50",
         "std": "14:20",
         "etd": "14:55",
-        "status": "Boarding Soon",
+        "status": "Final Call",
         "delayed": false
       },
       "at_risk": false
@@ -70,8 +56,8 @@
         "origin": "Brisbane",
         "sta": "14:05",
         "eta": "16:30",
-        "status": "Delayed 2h 25min",
-        "delayed": true
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "JQ837",
