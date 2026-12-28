@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:00:54.128208+10:00",
+  "generated_at": "2026-12-28T15:15:40.997968+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Cairns  Check in opens @ 12:50 & closes @ 13:50",
         "std": "14:20",
         "etd": "14:55",
-        "status": "Final Call",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -43,7 +43,7 @@
         "destination": "Brisbane  Check in opens @ 14:05 & closes @ 15:05",
         "std": "15:35",
         "etd": "15:35",
-        "status": "Check-in Open",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
