@@ -1,34 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:15:39.436853+10:00",
+  "generated_at": "2026-12-28T14:30:53.439267+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ836",
-        "carrier": "JQ",
-        "number": 836,
-        "origin": "Brisbane",
-        "sta": "14:05",
-        "eta": "14:05",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ837",
-        "carrier": "JQ",
-        "number": 837,
-        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
-        "std": "14:45",
-        "etd": "14:45",
-        "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "15:40",
-          "slip_min": -55
-        },
-        "delayed": true
-      },
-      "at_risk": false
-    },
     {
       "arrival": null,
       "departure": {
@@ -73,7 +46,7 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:41",
+        "eta": "14:38",
         "status": "On The Way",
         "delayed": false
       },
@@ -86,6 +59,37 @@
         "etd": "15:35",
         "status": "Check-in Open",
         "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "JQ836",
+        "carrier": "JQ",
+        "number": 836,
+        "origin": "Brisbane",
+        "sta": "14:05",
+        "eta": "16:30",
+        "status": "Delayed 2h 25min",
+        "eta_slipped": {
+          "prev_eta": "14:05",
+          "slip_min": 145
+        },
+        "delayed": true
+      },
+      "departure": {
+        "flight": "JQ837",
+        "carrier": "JQ",
+        "number": 837,
+        "destination": "Brisbane  Check in opens @ 12:45 & closes @ 14:05",
+        "std": "14:45",
+        "etd": "17:05",
+        "status": "Delayed",
+        "etd_slipped": {
+          "prev_etd": "14:45",
+          "slip_min": 140
+        },
+        "delayed": true
       },
       "at_risk": false
     }
