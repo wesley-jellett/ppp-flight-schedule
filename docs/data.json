@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:00:54.810796+10:00",
+  "generated_at": "2026-12-29T08:15:46.247211+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 842,
         "origin": "Melbourne",
         "sta": "08:30",
-        "eta": "09:21",
+        "eta": "09:07",
         "status": "On The Way",
         "delayed": false
       },
