@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:30:53.439267+10:00",
+  "generated_at": "2026-12-28T14:45:46.866458+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,7 +11,7 @@
         "destination": "Sydney  Check in opens @ 11:55 & closes @ 13:15",
         "std": "13:55",
         "etd": "14:05",
-        "status": "Boarding",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -23,8 +23,8 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "14:32",
-        "status": "On The Way",
+        "eta": "14:35",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -34,7 +34,7 @@
         "destination": "Cairns  Check in opens @ 12:50 & closes @ 13:50",
         "std": "14:20",
         "etd": "14:55",
-        "status": "Check-in Closed",
+        "status": "Boarding Soon",
         "delayed": false
       },
       "at_risk": false
@@ -46,8 +46,8 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "14:38",
-        "status": "On The Way",
+        "eta": "14:40",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -71,10 +71,6 @@
         "sta": "14:05",
         "eta": "16:30",
         "status": "Delayed 2h 25min",
-        "eta_slipped": {
-          "prev_eta": "14:05",
-          "slip_min": 145
-        },
         "delayed": true
       },
       "departure": {
@@ -85,10 +81,6 @@
         "std": "14:45",
         "etd": "17:05",
         "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "14:45",
-          "slip_min": 140
-        },
         "delayed": true
       },
       "at_risk": false
