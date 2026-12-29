@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-29T11:31:05.036240+10:00",
+  "generated_at": "2026-12-29T11:45:41.615793+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "VA1113",
-        "carrier": "VA",
-        "number": 1113,
-        "origin": "Brisbane",
-        "sta": "09:55",
-        "eta": "09:43",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1114",
-        "carrier": "VA",
-        "number": 1114,
-        "destination": "Brisbane  Check in open 9:05 - 9:55",
-        "std": "10:35",
-        "etd": "10:35",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ834",
@@ -32,7 +9,7 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:10",
+        "eta": "12:11",
         "status": "On The Way",
         "delayed": false
       },
@@ -55,9 +32,9 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:18",
-        "status": "Delayed 3min",
-        "delayed": true
+        "eta": "13:25",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": null,
       "at_risk": false
