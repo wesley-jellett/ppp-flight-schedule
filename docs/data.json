@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:01:03.545170+10:00",
+  "generated_at": "2026-12-29T13:15:58.896580+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,8 +32,8 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:13",
-        "status": "On The Way",
+        "eta": "13:11",
+        "status": "Landed",
         "delayed": false
       },
       "departure": null,
@@ -46,7 +46,7 @@
         "number": 81,
         "origin": "Cairns",
         "sta": "13:50",
-        "eta": "13:50",
+        "eta": "13:48",
         "status": "On The Way",
         "delayed": false
       },
@@ -71,7 +71,7 @@
         "destination": "Sydney  Check in open 11:55 - 13:15",
         "std": "13:55",
         "etd": "14:00",
-        "status": "Check-in Open",
+        "status": "Boarding Soon",
         "delayed": false
       },
       "at_risk": false
