@@ -170547,6 +170547,51 @@
             "at_risk": false
           }
         ]
+      },
+      {
+        "at": "15:15",
+        "flights": [
+          {
+            "flight": "VA1117",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:55",
+            "estimated": "14:43",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "VA1118",
+            "kind": "dep",
+            "route": "Brisbane  CHECK IN OPENS AT 13:40 AND CLOSES AT 15:05",
+            "scheduled": "15:35",
+            "estimated": "15:35",
+            "status": "Boarding",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ836",
+            "kind": "arr",
+            "route": "Brisbane",
+            "scheduled": "14:05",
+            "estimated": "13:49",
+            "status": "Landed",
+            "delayed": false,
+            "at_risk": false
+          },
+          {
+            "flight": "JQ837",
+            "kind": "dep",
+            "route": "Brisbane",
+            "scheduled": "14:45",
+            "estimated": "14:45",
+            "status": "Boarding Closed",
+            "delayed": false,
+            "at_risk": false
+          }
+        ]
       }
     ]
   }
