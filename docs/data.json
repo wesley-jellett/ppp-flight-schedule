@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-30T15:15:42.117751+10:00",
+  "generated_at": "2026-12-30T15:30:54.541377+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "VA1117",
-        "carrier": "VA",
-        "number": 1117,
-        "origin": "Brisbane",
-        "sta": "14:55",
-        "eta": "14:43",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "VA1118",
-        "carrier": "VA",
-        "number": 1118,
-        "destination": "Brisbane  CHECK IN OPENS AT 13:40 AND CLOSES AT 15:05",
-        "std": "15:35",
-        "etd": "15:35",
-        "status": "Boarding",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ836",
@@ -43,7 +20,30 @@
         "destination": "Brisbane",
         "std": "14:45",
         "etd": "14:45",
-        "status": "Boarding Closed",
+        "status": "Departed",
+        "delayed": false
+      },
+      "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "VA1117",
+        "carrier": "VA",
+        "number": 1117,
+        "origin": "Brisbane",
+        "sta": "14:55",
+        "eta": "14:43",
+        "status": "Landed",
+        "delayed": false
+      },
+      "departure": {
+        "flight": "VA1118",
+        "carrier": "VA",
+        "number": 1118,
+        "destination": "Brisbane  CHECK IN OPENS AT 13:40 AND CLOSES AT 15:05",
+        "std": "15:35",
+        "etd": "15:35",
+        "status": "Final Call",
         "delayed": false
       },
       "at_risk": false
