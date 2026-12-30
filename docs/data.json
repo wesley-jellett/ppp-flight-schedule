@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:30:49.793206+10:00",
+  "generated_at": "2026-12-31T07:45:42.606336+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -43,7 +43,7 @@
         "destination": "Brisbane",
         "std": "10:35",
         "etd": "10:35",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
