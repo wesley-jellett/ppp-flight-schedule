@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:45:43.988089+10:00",
+  "generated_at": "2026-12-30T11:01:01.479241+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -48,7 +48,7 @@
         "destination": "Sydney",
         "std": "13:55",
         "etd": "13:55",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
