@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:01:09.380025+10:00",
+  "generated_at": "2026-12-31T08:15:45.814126+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,8 +32,8 @@
         "number": 1113,
         "origin": "Brisbane",
         "sta": "09:55",
-        "eta": "09:55",
-        "status": null,
+        "eta": "09:50",
+        "status": "Early 5min",
         "delayed": false
       },
       "departure": {
