@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-30T14:15:40.121384+10:00",
+  "generated_at": "2026-12-30T14:30:53.559093+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:31",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "JQ836",
@@ -31,10 +17,10 @@
         "flight": "JQ837",
         "carrier": "JQ",
         "number": 837,
-        "destination": "Brisbane  CHECK IN OPENS AT 12:45 AND CLOSES AT 14:05",
+        "destination": "Brisbane",
         "std": "14:45",
         "etd": "14:45",
-        "status": "Boarding Soon",
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
@@ -48,7 +34,7 @@
         "destination": "Sydney",
         "std": "13:55",
         "etd": "14:15",
-        "status": "Final Call",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
