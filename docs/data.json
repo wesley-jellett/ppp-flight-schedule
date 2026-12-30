@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:30:51.839106+10:00",
+  "generated_at": "2026-12-31T08:45:41.388927+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -10,7 +10,7 @@
         "origin": "Melbourne",
         "sta": "08:30",
         "eta": "08:30",
-        "status": "On The Way",
+        "status": "Landed",
         "delayed": false
       },
       "departure": {
@@ -20,7 +20,7 @@
         "destination": "Melbourne",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Relax",
+        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
@@ -32,15 +32,15 @@
         "number": 1113,
         "origin": "Brisbane",
         "sta": "09:55",
-        "eta": "09:50",
-        "status": "Early 5min",
+        "eta": "09:38",
+        "status": "On The Way",
         "delayed": false
       },
       "departure": {
         "flight": "VA1114",
         "carrier": "VA",
         "number": 1114,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check in open at 9:05 check in close at 10:05",
         "std": "10:35",
         "etd": "10:35",
         "status": "Relax",
