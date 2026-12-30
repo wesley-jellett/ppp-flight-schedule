@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:30:48.867834+10:00",
+  "generated_at": "2026-12-30T11:45:17.764453+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:20",
+        "eta": "12:21",
         "status": "On The Way",
         "delayed": false
       },
@@ -34,10 +34,6 @@
         "sta": "13:15",
         "eta": "13:43",
         "status": "Delayed 28min",
-        "eta_slipped": {
-          "prev_eta": "13:15",
-          "slip_min": 28
-        },
         "delayed": true
       },
       "departure": null,
@@ -61,7 +57,7 @@
         "destination": "Brisbane  CHECK IN OPENS AT 12:45 AND CLOSES AT 14:05",
         "std": "14:45",
         "etd": "14:45",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
@@ -76,10 +72,6 @@
         "std": "13:55",
         "etd": "14:10",
         "status": "Check-in Open",
-        "etd_slipped": {
-          "prev_etd": "13:55",
-          "slip_min": 15
-        },
         "delayed": false
       },
       "at_risk": false
