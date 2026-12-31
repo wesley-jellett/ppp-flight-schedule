@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:00:57.977421+10:00",
+  "generated_at": "2026-12-31T16:15:44.494469+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,7 +11,7 @@
         "destination": "Sydney",
         "std": "13:55",
         "etd": "15:30",
-        "status": "Boarding",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
@@ -33,7 +33,7 @@
         "number": 1118,
         "destination": "Brisbane  Check-In Open @ 1:40 Check-In Closes @ 3:05",
         "std": "15:35",
-        "etd": "16:00",
+        "etd": "16:06",
         "status": "Boarding",
         "delayed": false
       },
