@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:01:03.755289+10:00",
+  "generated_at": "2026-12-31T10:15:49.467322+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -20,7 +20,7 @@
         "destination": "Brisbane  Check in close at 10:05",
         "std": "10:35",
         "etd": "10:35",
-        "status": "Final Call",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -43,7 +43,7 @@
         "destination": "Brisbane  Check-In Opens @ 11:05 Check-In Close @ 12:25",
         "std": "13:05",
         "etd": "13:05",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
@@ -68,7 +68,7 @@
         "flight": "JQ839",
         "carrier": "JQ",
         "number": 839,
-        "destination": "Sydney",
+        "destination": "Sydney  Check-In Open @ 11:55 Check-In Closes & 1:15",
         "std": "13:55",
         "etd": "13:55",
         "status": null,
@@ -91,7 +91,7 @@
         "flight": "VA1118",
         "carrier": "VA",
         "number": 1118,
-        "destination": "Brisbane",
+        "destination": "Brisbane  Check-In Open @ 1:40 Check-In Closes @ 3:05",
         "std": "15:35",
         "etd": "15:35",
         "status": null,
