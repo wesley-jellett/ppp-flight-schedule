@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:45:39.467962+10:00",
+  "generated_at": "2027-01-01T09:00:55.475521+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -43,7 +43,7 @@
         "destination": "Cairns  Check in open 10:20 - 11:20",
         "std": "11:50",
         "etd": "11:50",
-        "status": null,
+        "status": "Relax",
         "delayed": false
       },
       "at_risk": false
