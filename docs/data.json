@@ -1,21 +1,7 @@
 {
-  "generated_at": "2026-12-31T16:30:49.818941+10:00",
+  "generated_at": "2026-12-31T16:45:42.900604+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney",
-        "std": "13:55",
-        "etd": "15:30",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
     {
       "arrival": {
         "flight": "VA1117",
@@ -34,7 +20,7 @@
         "destination": "Brisbane  Check-In Open @ 1:40 Check-In Closes @ 3:05",
         "std": "15:35",
         "etd": "16:06",
-        "status": "Boarding",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": false
