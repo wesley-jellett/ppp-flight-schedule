@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-31T15:30:52.149188+10:00",
+  "generated_at": "2026-12-31T15:39:01.243654+10:00",
   "airport": "PPP",
   "pairs": [
+    {
+      "arrival": null,
+      "departure": {
+        "flight": "JQ839",
+        "carrier": "JQ",
+        "number": 839,
+        "destination": "Sydney",
+        "std": "13:55",
+        "etd": "15:30",
+        "status": "Boarding",
+        "delayed": false
+      },
+      "at_risk": false
+    },
     {
       "arrival": {
         "flight": "VA1117",
@@ -21,20 +35,6 @@
         "std": "15:35",
         "etd": "16:00",
         "status": "Relax",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": null,
-      "departure": {
-        "flight": "JQ839",
-        "carrier": "JQ",
-        "number": 839,
-        "destination": "Sydney",
-        "std": "13:55",
-        "etd": "15:30",
-        "status": "Boarding",
         "delayed": false
       },
       "at_risk": false
