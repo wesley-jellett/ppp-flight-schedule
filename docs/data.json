@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:30:47.105050+10:00",
+  "generated_at": "2027-01-01T09:45:39.408141+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -21,10 +21,6 @@
         "std": "09:10",
         "etd": "10:00",
         "status": "Delayed",
-        "etd_slipped": {
-          "prev_etd": "09:10",
-          "slip_min": 50
-        },
         "delayed": true
       },
       "at_risk": false
