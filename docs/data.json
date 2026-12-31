@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:30:49.203293+10:00",
+  "generated_at": "2027-01-01T07:45:41.982535+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,20 +11,16 @@
         "sta": "08:30",
         "eta": "08:13",
         "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "08:30",
-          "slip_min": -17
-        },
         "delayed": false
       },
       "departure": {
         "flight": "JQ843",
         "carrier": "JQ",
         "number": 843,
-        "destination": "Melbourne",
+        "destination": "Melbourne  Check in open 7:10 - 8:30",
         "std": "09:10",
         "etd": "09:10",
-        "status": "Relax",
+        "status": "Check-in Open",
         "delayed": false
       },
       "at_risk": false
@@ -44,7 +40,7 @@
         "flight": "QN86",
         "carrier": "QN",
         "number": 86,
-        "destination": "Cairns",
+        "destination": "Cairns  Check in open 10:20 - 11:20",
         "std": "11:50",
         "etd": "11:50",
         "status": null,
