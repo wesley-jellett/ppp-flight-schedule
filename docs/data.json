@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:15:44.962409+10:00",
+  "generated_at": "2026-12-31T13:30:53.277168+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -32,7 +32,7 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:32",
+        "eta": "13:34",
         "status": "On The Way",
         "delayed": false
       },
@@ -45,10 +45,10 @@
         "flight": "JQ839",
         "carrier": "JQ",
         "number": 839,
-        "destination": "Sydney  Check-In Open @ 11:55 Check-In Closes & 1:15",
+        "destination": "Sydney",
         "std": "13:55",
         "etd": "14:10",
-        "status": "Check-in Open",
+        "status": "Boarding Soon",
         "delayed": false
       },
       "at_risk": false
