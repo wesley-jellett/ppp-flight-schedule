@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:15:40.066289+10:00",
+  "generated_at": "2027-01-01T12:30:51.813015+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 834,
         "origin": "Brisbane",
         "sta": "12:25",
-        "eta": "12:30",
+        "eta": "12:36",
         "status": "On The Way",
         "delayed": false
       },
@@ -32,11 +32,11 @@
         "number": 85,
         "origin": "Cairns",
         "sta": "11:20",
-        "eta": "12:37",
+        "eta": "12:58",
         "status": "On The Way",
         "eta_slipped": {
-          "prev_eta": "12:05",
-          "slip_min": 32
+          "prev_eta": "12:37",
+          "slip_min": 21
         },
         "delayed": false
       },
@@ -47,7 +47,7 @@
         "destination": "Cairns  Check in open 10:20 - 11:20",
         "std": "11:50",
         "etd": "11:50",
-        "status": "Relax",
+        "status": "Departed",
         "delayed": false
       },
       "at_risk": true
@@ -59,7 +59,7 @@
         "number": 840,
         "origin": "Sydney",
         "sta": "13:15",
-        "eta": "13:25",
+        "eta": "13:12",
         "status": "On The Way",
         "delayed": false
       },
