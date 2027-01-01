@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:00:54.896969+10:00",
+  "generated_at": "2027-01-01T14:15:36.123371+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -11,7 +11,7 @@
         "destination": "Sydney  Check in open 11:55 - 13:15",
         "std": "13:55",
         "etd": "13:55",
-        "status": "Boarding",
+        "status": "Boarding Closed",
         "delayed": false
       },
       "at_risk": false
@@ -24,7 +24,7 @@
         "origin": "Cairns",
         "sta": "11:20",
         "eta": "14:02",
-        "status": "On The Way",
+        "status": "Landed",
         "delayed": false
       },
       "departure": null,
@@ -37,7 +37,7 @@
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:14",
+        "eta": "14:19",
         "status": "On The Way",
         "delayed": false
       },
