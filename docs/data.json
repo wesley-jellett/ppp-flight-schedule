@@ -1,34 +1,7 @@
 {
-  "generated_at": "2027-01-01T12:01:04.255101+10:00",
+  "generated_at": "2027-01-01T12:15:40.066289+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "QN85",
-        "carrier": "QN",
-        "number": 85,
-        "origin": "Cairns",
-        "sta": "11:20",
-        "eta": "12:05",
-        "status": "On The Way",
-        "eta_slipped": {
-          "prev_eta": "11:45",
-          "slip_min": 20
-        },
-        "delayed": false
-      },
-      "departure": {
-        "flight": "QN86",
-        "carrier": "QN",
-        "number": 86,
-        "destination": "Cairns  Check in open 10:20 - 11:20",
-        "std": "11:50",
-        "etd": "11:50",
-        "status": "Relax",
-        "delayed": false
-      },
-      "at_risk": true
-    },
     {
       "arrival": {
         "flight": "JQ834",
@@ -51,6 +24,33 @@
         "delayed": false
       },
       "at_risk": false
+    },
+    {
+      "arrival": {
+        "flight": "QN85",
+        "carrier": "QN",
+        "number": 85,
+        "origin": "Cairns",
+        "sta": "11:20",
+        "eta": "12:37",
+        "status": "On The Way",
+        "eta_slipped": {
+          "prev_eta": "12:05",
+          "slip_min": 32
+        },
+        "delayed": false
+      },
+      "departure": {
+        "flight": "QN86",
+        "carrier": "QN",
+        "number": 86,
+        "destination": "Cairns  Check in open 10:20 - 11:20",
+        "std": "11:50",
+        "etd": "11:50",
+        "status": "Relax",
+        "delayed": false
+      },
+      "at_risk": true
     },
     {
       "arrival": {
