@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:00:57.495788+10:00",
+  "generated_at": "2027-01-01T11:15:37.491646+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -9,7 +9,7 @@
         "number": 85,
         "origin": "Cairns",
         "sta": "11:20",
-        "eta": "11:14",
+        "eta": "11:25",
         "status": "On The Way",
         "delayed": false
       },
