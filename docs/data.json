@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:15:38.412621+10:00",
+  "generated_at": "2027-01-01T15:30:46.672556+10:00",
   "airport": "PPP",
   "pairs": [
     {
@@ -19,11 +19,15 @@
         "number": 837,
         "destination": "Brisbane  Check in open 12:45 - 14:05",
         "std": "14:45",
-        "etd": "14:45",
-        "status": "Boarding Soon",
+        "etd": "15:30",
+        "status": "Relax",
+        "etd_slipped": {
+          "prev_etd": "14:45",
+          "slip_min": 45
+        },
         "delayed": false
       },
-      "at_risk": true
+      "at_risk": false
     },
     {
       "arrival": {
