@@ -1,44 +1,7 @@
 {
-  "generated_at": "2027-01-01T13:45:49.002355+10:00",
+  "generated_at": "2027-01-01T14:00:54.896969+10:00",
   "airport": "PPP",
   "pairs": [
-    {
-      "arrival": {
-        "flight": "JQ834",
-        "carrier": "JQ",
-        "number": 834,
-        "origin": "Brisbane",
-        "sta": "12:25",
-        "eta": "12:34",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": {
-        "flight": "JQ835",
-        "carrier": "JQ",
-        "number": 835,
-        "destination": "Brisbane  Check in open 11:05 - 12:25",
-        "std": "13:05",
-        "etd": "13:05",
-        "status": "Departed",
-        "delayed": false
-      },
-      "at_risk": false
-    },
-    {
-      "arrival": {
-        "flight": "JQ840",
-        "carrier": "JQ",
-        "number": 840,
-        "origin": "Sydney",
-        "sta": "13:15",
-        "eta": "13:10",
-        "status": "Landed",
-        "delayed": false
-      },
-      "departure": null,
-      "at_risk": false
-    },
     {
       "arrival": null,
       "departure": {
@@ -74,7 +37,7 @@
         "number": 836,
         "origin": "Brisbane",
         "sta": "14:05",
-        "eta": "14:06",
+        "eta": "14:14",
         "status": "On The Way",
         "delayed": false
       },
@@ -97,9 +60,9 @@
         "number": 1117,
         "origin": "Brisbane",
         "sta": "14:55",
-        "eta": "15:05",
-        "status": "Delayed 10min",
-        "delayed": true
+        "eta": "15:08",
+        "status": "On The Way",
+        "delayed": false
       },
       "departure": {
         "flight": "VA1118",
